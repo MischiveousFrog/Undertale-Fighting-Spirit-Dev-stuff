@@ -1,0 +1,25 @@
+[remap]
+
+importer="font_data_image"
+type="FontFile"
+uid="uid://40tp3f2q67e"
+path="res://.godot/imported/NameFont.png-3f19a5e308ab027bf3e7f7b2328d3c07.fontdata"
+
+[deps]
+
+source_file="res://NameFont.png"
+dest_files=["res://.godot/imported/NameFont.png-3f19a5e308ab027bf3e7f7b2328d3c07.fontdata"]
+
+[params]
+
+character_ranges=PackedStringArray("\'!\'-\'_\'", "\'{\'-\'~\'")
+kerning_pairs=PackedStringArray()
+columns=9
+rows=8
+image_margin=Rect2i(0, 0, 0, 0)
+character_margin=Rect2i(0, 0, 0, 0)
+ascent=0
+descent=0
+fallbacks=[]
+compress=true
+scaling_mode=2

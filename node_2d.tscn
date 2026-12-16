@@ -1,0 +1,184 @@
+[gd_scene format=3 uid="uid://cfj1rwx1a4eq2"]
+
+[ext_resource type="Texture2D" uid="uid://1wb6aygyyjcr" path="res://Battle/BattleButtons.png" id="1_q6r6c"]
+[ext_resource type="Texture2D" uid="uid://njldyqacuj7e" path="res://Battle/orange.png" id="1_wtcfe"]
+[ext_resource type="Texture2D" uid="uid://b2wslmlox5len" path="res://Battle/scientist.png" id="2_0e48y"]
+[ext_resource type="Script" uid="uid://b2j38hp3f2vk" path="res://soul.gd" id="2_epypp"]
+[ext_resource type="Texture2D" uid="uid://k6yxxxrcwo1q" path="res://Battle/BattleBox.png" id="4_0hol4"]
+[ext_resource type="FontFile" uid="uid://40tp3f2q67e" path="res://NameFont.png" id="6_d21ai"]
+[ext_resource type="Script" uid="uid://b30om55d7x73f" path="res://player.gd" id="7_4d7sh"]
+[ext_resource type="Texture2D" uid="uid://cdbo2hxkuncss" path="res://Battle/HPKR.png" id="7_rj586"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2pn8t"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1xtfn"]
+size = Vector2(803, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2pn8t"]
+size = Vector2(7.875, 207)
+
+[node name="BattleScreen" type="Node2D" unique_id=428711007]
+
+[node name="FIGHTButton" type="Sprite2D" parent="." unique_id=744794916]
+texture_filter = 1
+texture_repeat = 1
+position = Vector2(230.5, 600.5)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_q6r6c")
+hframes = 2
+vframes = 4
+
+[node name="ACTButton" type="Sprite2D" parent="." unique_id=575862291]
+texture_filter = 1
+texture_repeat = 1
+position = Vector2(446.5, 600.5)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_q6r6c")
+hframes = 2
+vframes = 4
+frame = 2
+
+[node name="ITEMButton" type="Sprite2D" parent="." unique_id=991460647]
+texture_filter = 1
+texture_repeat = 1
+position = Vector2(661.5, 600.5)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_q6r6c")
+hframes = 2
+vframes = 4
+frame = 4
+
+[node name="MERCYButton" type="Sprite2D" parent="." unique_id=1264292153]
+texture_filter = 1
+texture_repeat = 1
+position = Vector2(876.5, 600.5)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_q6r6c")
+hframes = 2
+vframes = 4
+frame = 6
+
+[node name="SOUL" type="CharacterBody2D" parent="." unique_id=837107310]
+position = Vector2(555, 415)
+wall_min_slide_angle = 0.0
+script = ExtResource("2_epypp")
+
+[node name="Collision" type="CollisionShape2D" parent="SOUL" unique_id=1200097149]
+shape = SubResource("CircleShape2D_2pn8t")
+
+[node name="Sprite" type="Sprite2D" parent="SOUL" unique_id=794669977]
+texture_filter = 1
+texture_repeat = 1
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("1_wtcfe")
+hframes = 2
+
+[node name="Battler" type="Node2D" parent="." unique_id=371010654]
+
+[node name="Scientist" type="Sprite2D" parent="Battler" unique_id=2071919284]
+texture_filter = 1
+texture_repeat = 1
+position = Vector2(557, 159)
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("2_0e48y")
+
+[node name="BattleBox" type="StaticBody2D" parent="." unique_id=1667611]
+position = Vector2(445, 380)
+
+[node name="DownHB" type="CollisionShape2D" parent="BattleBox" unique_id=931723411]
+position = Vector2(108.5, 131)
+shape = SubResource("RectangleShape2D_1xtfn")
+
+[node name="RightHB" type="CollisionShape2D" parent="BattleBox" unique_id=1556299813]
+texture_filter = 1
+texture_repeat = 1
+position = Vector2(514, 31.5)
+shape = SubResource("RectangleShape2D_2pn8t")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="BattleBox" unique_id=1934740486]
+z_index = -1
+texture_filter = 1
+texture_repeat = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -301.0
+offset_top = -72.0
+offset_right = 518.0
+offset_bottom = 135.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_0hol4")
+patch_margin_left = 8
+patch_margin_top = 8
+patch_margin_right = 8
+patch_margin_bottom = 8
+
+[node name="LeftHB" type="CollisionShape2D" parent="BattleBox" unique_id=1156254355]
+texture_filter = 1
+texture_repeat = 1
+position = Vector2(-296.9375, 31.5)
+shape = SubResource("RectangleShape2D_2pn8t")
+
+[node name="UpHB" type="CollisionShape2D" parent="BattleBox" unique_id=2121594300]
+position = Vector2(108.5, -68.00003)
+rotation = -3.1415925
+shape = SubResource("RectangleShape2D_1xtfn")
+
+[node name="PlrName" type="Label" parent="." unique_id=1601912433]
+offset_left = 144.0
+offset_top = 527.0
+offset_right = 264.0
+offset_bottom = 559.0
+theme_override_fonts/font = ExtResource("6_d21ai")
+theme_override_font_sizes/font_size = 32
+text = "FROG"
+
+[node name="LVText" type="Label" parent="." unique_id=57270660]
+offset_left = 287.0
+offset_top = 527.0
+offset_right = 335.0
+offset_bottom = 559.0
+theme_override_fonts/font = ExtResource("6_d21ai")
+theme_override_font_sizes/font_size = 32
+text = "LV"
+
+[node name="LV" type="Label" parent="." unique_id=256520143]
+offset_left = 341.0
+offset_top = 527.0
+offset_right = 389.0
+offset_bottom = 559.0
+theme_override_fonts/font = ExtResource("6_d21ai")
+theme_override_font_sizes/font_size = 32
+text = "1"
+
+[node name="HPBarBottom" type="Polygon2D" parent="." unique_id=1287563787]
+position = Vector2(502, 541)
+scale = Vector2(0.8530929, 1.5)
+color = Color(0.9882353, 0, 0, 1)
+offset = Vector2(-83.22656, -106.000015)
+polygon = PackedVector2Array(83, 97, 83, 115, 126, 115, 126, 106.26337, 126, 97)
+script = ExtResource("7_4d7sh")
+
+[node name="HPText" type="Label" parent="HPBarBottom" unique_id=2135019863]
+offset_left = 70.33234
+offset_top = -10.0
+offset_right = 190.33234
+offset_bottom = 22.0
+scale = Vector2(1.2555916, 0.6832512)
+theme_override_fonts/font = ExtResource("6_d21ai")
+theme_override_font_sizes/font_size = 32
+text = "20/20"
+
+[node name="HPBarTop" type="Polygon2D" parent="HPBarBottom" unique_id=1394877671]
+z_index = 1
+scale = Vector2(0.99999994, 1)
+color = Color(0.9882353, 0.9882353, 0, 1)
+offset = Vector2(-83.22656, -106.000015)
+polygon = PackedVector2Array(83, 97, 83, 115, 126, 115, 126, 106.26337, 126, 97)
+
+[node name="HpText" type="Sprite2D" parent="." unique_id=735583946]
+position = Vector2(472.00003, 540)
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("7_rj586")
+vframes = 2
