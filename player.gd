@@ -1,5 +1,6 @@
 extends Node2D
 
+@onready var PlrName : Label = $"../PlrName"
 
 @onready var HP : float = 25
 @onready var MaxHP : float = 25

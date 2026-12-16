@@ -132,7 +132,7 @@ offset_right = 264.0
 offset_bottom = 559.0
 theme_override_fonts/font = ExtResource("6_d21ai")
 theme_override_font_sizes/font_size = 32
-text = "FROG"
+text = "0NAME"
 
 [node name="LVText" type="Label" parent="." unique_id=57270660]
 offset_left = 287.0
